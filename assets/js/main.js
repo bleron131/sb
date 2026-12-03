@@ -93,32 +93,68 @@
     });
   });
 
-  /* ---------- Speisekarte: aktive Kategorie hervorheben ---------- */
+  /* ---------- Speisekarte: aktive Kategorie hervorheben ----------
+     Markiert wird die Kategorie, deren Überschrift zuletzt unter der Kategorie-Leiste
+     durchgescrollt ist. Ausserhalb der Speisekarte ist keine markiert. Stehen mehrere
+     Kategorien in einer Reihe (Computer), gewinnt die angetippte, sonst die erste. */
   var chips = Array.prototype.slice.call(document.querySelectorAll('.cat-list .chip'));
   var catList = document.querySelector('.cat-list');
-  if ('IntersectionObserver' in window && chips.length) {
-    var byId = {};
-    chips.forEach(function (c) { byId[c.getAttribute('href').slice(1)] = c; });
+  var catNav = document.querySelector('.cat-nav');
+  var menuGrid = document.querySelector('.menu-grid');
+  if (chips.length && catList && catNav && menuGrid) {
+    var cats = chips.map(function (c) {
+      return { chip: c, el: document.getElementById(c.getAttribute('href').slice(1)) };
+    }).filter(function (x) { return x.el; });
     var active = null;
+    var clicked = null;
+
     var setActive = function (chip) {
       if (chip === active) return;
       if (active) { active.classList.remove('is-active'); active.removeAttribute('aria-current'); }
       active = chip;
+      if (!chip) return;
       chip.classList.add('is-active');
       chip.setAttribute('aria-current', 'true');
       // Chip in der waagrechten Leiste sichtbar halten (nur die Leiste scrollen, nicht die Seite)
-      var l = chip.offsetLeft - catList.offsetLeft - 16;
-      catList.scrollTo({ left: l, behavior: 'smooth' });
+      if (catList.scrollWidth > catList.clientWidth) {
+        catList.scrollTo({ left: Math.max(0, chip.offsetLeft - catList.offsetLeft - 16), behavior: 'smooth' });
+      }
     };
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting && byId[en.target.id]) setActive(byId[en.target.id]);
+
+    var update = function () {
+      var line = catNav.getBoundingClientRect().bottom + 24;
+      var grid = menuGrid.getBoundingClientRect();
+      // Speisekarte noch nicht erreicht oder schon vorbei: nichts markieren
+      if (grid.top > line || grid.bottom < line) { setActive(null); return; }
+      var bestTop = -Infinity, row = [];
+      cats.forEach(function (x) {
+        var t = Math.round(x.el.getBoundingClientRect().top);
+        if (t > line) return;
+        if (t > bestTop + 2) { bestTop = t; row = [x]; }
+        else if (Math.abs(t - bestTop) <= 2) { row.push(x); }
       });
-    }, { rootMargin: '-35% 0px -55% 0px' });
-    Object.keys(byId).forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) spy.observe(el);
+      if (!row.length) { setActive(null); return; }
+      var pick = row.filter(function (x) { return x.chip === clicked; })[0] || row[0];
+      setActive(pick.chip);
+    };
+
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () { clicked = c; setActive(c); });
     });
+    // Nach eigenem Scrollen (Wischen, Mausrad) gilt die angetippte Kategorie nicht mehr bevorzugt
+    ['wheel', 'touchmove', 'keydown'].forEach(function (ev) {
+      window.addEventListener(ev, function () { clicked = null; }, { passive: true });
+    });
+
+    var ticking = false;
+    var onScroll = function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { ticking = false; update(); });
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    update();
   }
 
   /* ---------- Sanftes Einblenden ---------- */

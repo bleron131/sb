@@ -239,7 +239,7 @@ button { font: inherit; cursor: pointer; }
   font-weight: 700; font-size: .9375rem;
   transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
 }
-.chip:hover { border-color: var(--text); }
+@media (hover: hover) { .chip:hover { border-color: var(--text); } }
 .chip.is-active { background: var(--text); color: var(--cream); border-color: var(--text); }
 
 .menu-grid { display: grid; gap: 16px; }
