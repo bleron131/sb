@@ -12,3 +12,23 @@ Vorlage für neue Kunden-Websites. Enthält schon:
 3. In Claude Code einen neuen Chat mit diesem neuen Projekt starten
    und als Umgebung **BMWeb** auswählen (sonst funktioniert 21st nicht).
 4. Schreiben, was gebaut werden soll, z. B. „Bau eine Website für eine Bäckerei“.
+
+---
+
+# Seaside Smashies – Website
+
+Statische Website (HTML/CSS/JS, kein Build-Schritt). Einfach `index.html` im Browser öffnen.
+
+| Datei | Inhalt |
+|---|---|
+| `index.html` | Startseite, Speisekarte, Über uns, Öffnungszeiten & Kontakt |
+| `impressum.html`, `datenschutz.html` | Rechtliches (noch mit Platzhaltern) |
+| `assets/css/style.css` | Design |
+| `assets/js/main.js` | Handy-Menü, „Jetzt geöffnet“-Anzeige, Kategorie-Leiste |
+
+**Öffnungszeiten ändern:** in `index.html` in der Tabelle `class="hours"` den Text **und**
+die Werte `data-open` / `data-close` anpassen (daraus rechnet die „Jetzt geöffnet“-Anzeige).
+
+**Just-Eat-Link eintragen:** alle `https://www.just-eat.ch/` in `index.html` durch den genauen Link ersetzen.
+
+**Platzhalter finden:** nach `class="ph` suchen.
