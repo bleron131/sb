@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Seaside Smashies – Smashburger in Staad am Bodensee</title>
+  <meta name="description" content="Seaside Smashies in Staad: frisch gesmashte Burger, Chicken, Veggie-Falafel, Pepito und Snacks. Take-away, Lieferung und Sitzplätze im Freien direkt am Bodensee." />
+  <meta name="theme-color" content="#060806" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Seaside Smashies – Smashburger in Staad" />
+  <meta property="og:description" content="Frisch gesmashte Burger direkt am Bodensee. Take-away &amp; Lieferung." />
+  <meta property="og:image" content="assets/img/og-image.jpg" />
+  <meta property="og:locale" content="de_CH" />
+
+  <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/karla.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="assets/img/burger-hero-900.webp" imagesrcset="assets/img/burger-hero-900.webp 900w, assets/img/burger-hero-1600.webp 1600w" imagesizes="(min-width: 960px) 62vw, 100vw" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FastFoodRestaurant",
+    "name": "Seaside Smashies",
+    "servesCuisine": ["Burger", "American"],
+    "priceRange": "CHF 10–20",
+    "telephone": "+41718555056",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hauptstrasse 2",
+      "postalCode": "9422",
+      "addressLocality": "Staad",
+      "addressCountry": "CH"
+    },
+    "acceptsReservations": false,
+    "sameAs": ["https://www.tiktok.com/@seasidesmashies"]
+  }
+  </script>
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Icon-Sprite (Lucide, ISC-Lizenz) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="i-bike" viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24"><path d="M3 11 22 2l-9 19-2-8-8-2z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 448 512"><path fill="currentColor" stroke="none" d="M448 209.91a210.06 210.06 0 0 1-122.77-39.25v178.72A162.55 162.55 0 1 1 185 188.31v89.89a74.62 74.62 0 1 0 52.23 71.18V0h88a121.18 121.18 0 0 0 1.86 22.17A122.18 122.18 0 0 0 381 102.39a121.43 121.43 0 0 0 67 20.14Z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Seaside Smashies – zur Startseite">
+      <span class="ph ph-logo" title="Platzhalter: Logo fehlt">Logo</span>
+      <span class="brand-word">Seaside <em>Smashies</em></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="#speisekarte">Speisekarte</a></li>
+        <li><a href="#ueber-uns">Über uns</a></li>
+        <li><a href="#besuch">Öffnungszeiten &amp; Kontakt</a></li>
+      </ul>
+    </nav>
+
+    <a href="https://www.just-eat.ch/" class="btn btn-red btn-sm header-cta" target="_blank" rel="noopener">Jetzt bestellen</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mainNav">
+      <svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="inhalt">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media">
+      <picture>
+        <source type="image/webp" srcset="assets/img/burger-hero-900.webp 900w, assets/img/burger-hero-1600.webp 1600w" sizes="(min-width: 960px) 62vw, 100vw" />
+        <img src="assets/img/burger-hero-1200.jpg" width="1200" height="602" alt="Double Smashburger mit zwei krossen Patties, geschmolzenem Cheddar, Salat, Tomate und Essiggurken im glänzenden Brioche Bun" fetchpriority="high" />
+      </picture>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="status-pill" data-open-status hidden>
+          <span class="dot" aria-hidden="true"></span><span class="status-text"></span>
+        </p>
+        <h1 id="hero-title" class="hero-title">
+          Gesmasht.<br />
+          Gestapelt.<br />
+          <span class="accent">Seaside.</span>
+        </h1>
+        <p class="hero-sub">
+          Handgemachte Smashburger, direkt am Bodensee gebraten – saftig im Kern,
+          kross am Rand. Frisch für dich gesmasht in Staad.
+        </p>
+        <div class="hero-cta">
+          <a href="https://www.just-eat.ch/" class="btn btn-red btn-lg" target="_blank" rel="noopener">
+            Jetzt bestellen
+            <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <a href="#speisekarte" class="btn btn-ghost btn-lg">Speisekarte ansehen</a>
+        </div>
+        <p class="ph ph-inline">Platzhalter: genauer Just-Eat-Link von Seaside Smashies fehlt – Button führt vorerst nur auf just-eat.ch</p>
+
+        <ul class="hero-facts" aria-label="Unser Angebot">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg>Take-away</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-bike"/></svg>Lieferung</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg>Hunde willkommen</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-sun"/></svg>Sitzplätze im Freien</li>
+        </ul>
+      </div>
+    </div>
+
+    <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40c120 26 240 26 360 0s240-26 360 0 240 26 360 0 240-26 360 0v40H0z" fill="var(--sea)"/>
+      <path d="M0 56c120 20 240 20 360 0s240-20 360 0 240 20 360 0 240-20 360 0v24H0z" fill="var(--cream)"/>
+    </svg>
+  </section>
+
+  <!-- ================= SPEISEKARTE ================= -->
+  <section id="speisekarte" class="section menu" aria-labelledby="menu-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Speisekarte</p>
+        <h2 id="menu-title" class="section-title">Unsere Smash-Klassiker</h2>
+        <p class="section-sub">Alle Preise in CHF inkl. MwSt.</p>
+      </header>
+    </div>
+
+    <nav class="cat-nav" aria-label="Kategorien der Speisekarte">
+      <div class="container">
+        <ul class="cat-list">
+          <li><a href="#k-double" class="chip">Double Smashies</a></li>
+          <li><a href="#k-single" class="chip">Single Smashies</a></li>
+          <li><a href="#k-chicken" class="chip">Chicken</a></li>
+          <li><a href="#k-veggie" class="chip">Veggie Falafel</a></li>
+          <li><a href="#k-pepito" class="chip">Pepito</a></li>
+          <li><a href="#k-snacks" class="chip">Snacks</a></li>
+          <li><a href="#k-drinks" class="chip">Getränke</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container menu-grid">
+
+      <section class="menu-cat menu-cat--star" id="k-double" aria-labelledby="h-double">
+        <h3 id="h-double">Double Smashies</h3>
+        <p class="cat-note">Brioche Bun mit 2× Smash Rindfleisch-Patty</p>
+        <ul class="dishes">
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Double Smashies </span>Classic</span><span class="leader" aria-hidden="true"></span><span class="price">12.90</span></div><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Double Smashies </span>Cheesy</span><span class="leader" aria-hidden="true"></span><span class="price">13.90</span></div><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Double Smashies </span>Seaside</span><span class="leader" aria-hidden="true"></span><span class="price">14.90</span></div><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></li>
+        </ul>
+      </section>
+
+      <section class="menu-cat" id="k-single" aria-labelledby="h-single">
+        <h3 id="h-single">Single Smashies</h3>
+        <p class="cat-note">Brioche Bun mit Smash Rindfleisch-Patty</p>
+        <ul class="dishes">
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Single Smashies </span>Classic</span><span class="leader" aria-hidden="true"></span><span class="price">10.90</span></div><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Single Smashies </span>Cheesy</span><span class="leader" aria-hidden="true"></span><span class="price">11.90</span></div><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Single Smashies </span>Seaside</span><span class="leader" aria-hidden="true"></span><span class="price">12.90</span></div><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></li>
+        </ul>
+      </section>
+
+      <section class="menu-cat" id="k-chicken" aria-labelledby="h-chicken">
+        <h3 id="h-chicken">Chicken Smashies</h3>
+        <p class="cat-note">Brioche Bun mit knusprigem Pouletfilet</p>
+        <ul class="dishes">
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Chicken Smashies </span>Classic</span><span class="leader" aria-hidden="true"></span><span class="price">12.90</span></div><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Chicken Smashies </span>Cheesy</span><span class="leader" aria-hidden="true"></span><span class="price">13.90</span></div><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Chicken Smashies </span>Seaside</span><span class="leader" aria-hidden="true"></span><span class="price">14.90</span></div><p class="dish-desc">Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></li>
+        </ul>
+      </section>
+
+      <section class="menu-cat" id="k-veggie" aria-labelledby="h-veggie">
+        <h3 id="h-veggie">Veggie Falafel Smashies</h3>
+        <p class="cat-note">Brioche Bun mit Falafel</p>
+        <ul class="dishes">
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Veggie Falafel Smashies </span>Classic</span><span class="leader" aria-hidden="true"></span><span class="price">12.90</span></div><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Veggie Falafel Smashies </span>Cheesy</span><span class="leader" aria-hidden="true"></span><span class="price">13.90</span></div><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+        </ul>
+      </section>
+
+      <section class="menu-cat" id="k-pepito" aria-labelledby="h-pepito">
+        <h3 id="h-pepito">Homemade Pepito</h3>
+        <p class="cat-note">Baguettebrot mit Pouletfleischstreifen</p>
+        <ul class="dishes">
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Homemade Pepito </span>Classic</span><span class="leader" aria-hidden="true"></span><span class="price">13.90</span></div><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Homemade Pepito </span>Cheesy</span><span class="leader" aria-hidden="true"></span><span class="price">14.90</span></div><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name"><span class="sr-only">Homemade Pepito </span>Seaside</span><span class="leader" aria-hidden="true"></span><span class="price">15.90</span></div><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></li>
+        </ul>
+      </section>
+
+      <section class="menu-cat" id="k-snacks" aria-labelledby="h-snacks">
+        <h3 id="h-snacks">Snacks</h3>
+        <ul class="dishes">
+          <li class="dish"><div class="dish-row"><span class="dish-name">Pommes Frites</span><span class="leader" aria-hidden="true"></span><span class="price">5.90</span></div><p class="dish-desc">Knusprige Kartoffelpommes</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name">Sweet Potatoes</span><span class="leader" aria-hidden="true"></span><span class="price">7.90</span></div><p class="dish-desc">Süsskartoffel-Pommes</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name">Country Potatoes</span><span class="leader" aria-hidden="true"></span><span class="price">7.90</span></div><p class="dish-desc">Kartoffel-Wedges</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name">Mozzarella Sticks <small>6 Stück</small></span><span class="leader" aria-hidden="true"></span><span class="price">8.50</span></div><p class="dish-desc">Mozzarella in knuspriger Panade</p></li>
+          <li class="dish"><div class="dish-row"><span class="dish-name">Chicken Nuggets <small>6 Stück</small></span><span class="leader" aria-hidden="true"></span><span class="price">8.90</span></div><p class="dish-desc">Poulet in knuspriger Panade</p></li>
+        </ul>
+      </section>
+
+      <section class="menu-cat menu-cat--wide" id="k-drinks" aria-labelledby="h-drinks">
+        <h3 id="h-drinks">Getränke</h3>
+        <div class="drink-groups">
+          <div>
+            <h4>Dosen</h4>
+            <ul class="dishes dishes--compact">
+              <li class="dish"><div class="dish-row"><span class="dish-name">Bier Dose 5 dl <small>Schützengarten</small></span><span class="leader" aria-hidden="true"></span><span class="price">5.50</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Coca Cola</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Coca Cola Zero</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Coca Cola Vanille</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Fanta Orange</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Fanta Mango Drachenfrucht</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Fanta Exotic</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="h4-spacer" aria-hidden="true">&nbsp;</h4>
+            <ul class="dishes dishes--compact">
+              <li class="dish"><div class="dish-row"><span class="dish-name">Oasis Tropical</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Oasis Erdbeere</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Oasis Cassis</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Oasis Apfel</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Hawai Tropical</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Esta Thé Peach</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Esta Thé Lemon</span><span class="leader" aria-hidden="true"></span><span class="price">3.90</span></div></li>
+            </ul>
+          </div>
+          <div>
+            <h4>PET-Flaschen &amp; Energy</h4>
+            <ul class="dishes dishes--compact">
+              <li class="dish"><div class="dish-row"><span class="dish-name">Coca Cola PET</span><span class="leader" aria-hidden="true"></span><span class="price">4.50</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Coca Cola Zero PET</span><span class="leader" aria-hidden="true"></span><span class="price">4.50</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Fanta Orange PET</span><span class="leader" aria-hidden="true"></span><span class="price">4.50</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Valser Still PET</span><span class="leader" aria-hidden="true"></span><span class="price">4.50</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">S. Pellegrino PET</span><span class="leader" aria-hidden="true"></span><span class="price">4.50</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Red Bull</span><span class="leader" aria-hidden="true"></span><span class="price">4.50</span></div></li>
+              <li class="dish"><div class="dish-row"><span class="dish-name">Red Bull Sugar Free</span><span class="leader" aria-hidden="true"></span><span class="price">4.50</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="container">
+      <p class="ph ph-block">Platzhalter: Herkunftsland von Rind- und Pouletfleisch fehlt (muss in der Schweiz angegeben werden) sowie ein Hinweis zu Allergenen. Bitte nachliefern.</p>
+      <div class="menu-order">
+        <p>Lust bekommen? Bestell bequem online oder ruf uns an.</p>
+        <div class="menu-order-btns">
+          <a href="https://www.just-eat.ch/" class="btn btn-red" target="_blank" rel="noopener">Jetzt bestellen</a>
+          <a href="tel:+41718555056" class="btn btn-outline-dark"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>071 855 50 56</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ÜBER UNS ================= -->
+  <section id="ueber-uns" class="section about" aria-labelledby="about-title">
+    <div class="container about-inner">
+      <div class="about-media">
+        <div class="ph ph-photo">
+          <strong>Platzhalter: Foto</strong>
+          <span>Bild vom Laden, vom Team an der Plancha oder vom Seeblick fehlt</span>
+        </div>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow eyebrow--light">Über uns</p>
+        <h2 id="about-title" class="section-title">Burger-Leidenschaft mit Blick aufs Wasser</h2>
+        <p>
+          Bei Seaside Smashies dreht sich alles um einen einzigen Anspruch: den besten Smashburger
+          der Ostschweiz zu machen. Unser Rindfleisch wird auf der heissen Plancha frisch gesmasht,
+          für maximal krosse Ränder und einen saftigen Kern – jede Bestellung frisch, jede Sauce hausgemacht.
+        </p>
+        <p>
+          Direkt am Bodensee in Staad verbinden wir amerikanisches Streetfood-Feeling mit Seeblick.
+          Ob zum Mitnehmen, liefern lassen oder gemütlich draussen sitzen – bei uns ist jeder willkommen,
+          sogar dein Hund.
+        </p>
+
+        <ul class="features">
+          <li>
+            <span class="feature-ico"><svg class="ico" aria-hidden="true"><use href="#i-flame"/></svg></span>
+            <div><h3>Frisch gesmasht</h3><p>Kein Fastfood von der Stange – jeder Patty wird live für dich auf der Plancha gebraten.</p></div>
+          </li>
+          <li>
+            <span class="feature-ico"><svg class="ico" aria-hidden="true"><use href="#i-bike"/></svg></span>
+            <div><h3>Take-away &amp; Lieferung</h3><p>Genuss to go oder bequem nach Hause geliefert – ganz wie es dir passt.</p></div>
+          </li>
+          <li>
+            <span class="feature-ico"><svg class="ico" aria-hidden="true"><use href="#i-paw"/></svg></span>
+            <div><h3>Hunde willkommen</h3><p>Vierbeiner sind bei uns im Innenbereich herzlich willkommen.</p></div>
+          </li>
+          <li>
+            <span class="feature-ico"><svg class="ico" aria-hidden="true"><use href="#i-sun"/></svg></span>
+            <div><h3>Sitzplätze im Freien</h3><p>Geniess deinen Burger draussen, direkt am Bodensee.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BESUCH: ZEITEN, ADRESSE, KONTAKT ================= -->
+  <section id="besuch" class="section visit" aria-labelledby="visit-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Öffnungszeiten &amp; Kontakt</p>
+        <h2 id="visit-title" class="section-title">Besuch uns in Staad</h2>
+      </header>
+
+      <div class="visit-grid">
+        <!-- Öffnungszeiten -->
+        <article class="card hours-card" aria-labelledby="hours-title">
+          <div class="card-head">
+            <span class="card-ico"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></span>
+            <h3 id="hours-title">Öffnungszeiten</h3>
+          </div>
+          <p class="status-pill status-pill--light" data-open-status hidden>
+            <span class="dot" aria-hidden="true"></span><span class="status-text"></span>
+          </p>
+          <table class="hours">
+            <caption class="sr-only">Öffnungszeiten pro Wochentag</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Montag</th><td>Geschlossen</td></tr>
+              <tr data-day="2" data-open="11:30" data-close="21:00"><th scope="row">Dienstag</th><td>11:30 – 21:00</td></tr>
+              <tr data-day="3" data-open="11:30" data-close="21:00"><th scope="row">Mittwoch</th><td>11:30 – 21:00</td></tr>
+              <tr data-day="4" data-open="11:30" data-close="21:00"><th scope="row">Donnerstag</th><td>11:30 – 21:00</td></tr>
+              <tr data-day="5" data-open="11:30" data-close="22:00"><th scope="row">Freitag</th><td>11:30 – 22:00</td></tr>
+              <tr data-day="6" data-open="12:00" data-close="22:00"><th scope="row">Samstag</th><td><span class="ph ph-tag" title="Quellen widersprechen sich: 11:30 oder 12:00?">11:30/12:00?</span> – 22:00</td></tr>
+              <tr data-day="0" data-open="12:00" data-close="21:00"><th scope="row">Sonntag</th><td>12:00 – 21:00</td></tr>
+            </tbody>
+          </table>
+          <p class="fine">Öffnungszeiten können an Feiertagen abweichen – bitte vorab telefonisch bestätigen.</p>
+        </article>
+
+        <!-- Kontakt -->
+        <article class="card contact-card" aria-labelledby="contact-title">
+          <div class="card-head">
+            <span class="card-ico"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <h3 id="contact-title">Adresse &amp; Kontakt</h3>
+          </div>
+
+          <address class="contact-list">
+            <div class="contact-row">
+              <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>
+              <div>
+                <span class="label">Adresse</span>
+                <span class="value" id="addr">Hauptstrasse 2, 9422 Staad, Schweiz</span>
+              </div>
+              <button class="icon-btn" type="button" data-copy="Hauptstrasse 2, 9422 Staad, Schweiz" aria-label="Adresse kopieren">
+                <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>
+              </button>
+            </div>
+            <div class="contact-row">
+              <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+              <div>
+                <span class="label">Telefon</span>
+                <a class="value" href="tel:+41718555056">+41 71 855 50 56</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>
+              <div>
+                <span class="label">E-Mail</span>
+                <span class="ph ph-tag">Platzhalter: E-Mail-Adresse fehlt</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <svg class="ico" aria-hidden="true"><use href="#i-tiktok"/></svg>
+              <div>
+                <span class="label">TikTok</span>
+                <a class="value" href="https://www.tiktok.com/@seasidesmashies" target="_blank" rel="noopener">@seasidesmashies</a>
+              </div>
+            </div>
+          </address>
+
+          <div class="contact-actions">
+            <a href="tel:+41718555056" class="btn btn-red"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Anrufen</a>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Hauptstrasse+2,+9422+Staad,+Schweiz" class="btn btn-outline-dark" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-nav"/></svg>Route planen</a>
+          </div>
+          <p class="copy-toast" role="status" aria-live="polite"></p>
+        </article>
+
+        <!-- Karte -->
+        <div class="map-wrap">
+          <a class="map-fallback" href="https://www.google.com/maps/search/?api=1&amp;query=Hauptstrasse+2,+9422+Staad,+Schweiz" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>
+            <span>Hauptstrasse 2, 9422 Staad</span>
+            <span class="map-fallback-link">In Google Maps öffnen</span>
+          </a>
+          <iframe
+            title="Karte: Seaside Smashies, Hauptstrasse 2, 9422 Staad"
+            src="https://www.google.com/maps?q=Hauptstrasse+2,+9422+Staad,+Schweiz&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="brand-word brand-word--footer">Seaside <em>Smashies</em></p>
+      <p class="footer-tag">Frisch gesmashte Burger direkt am Bodensee in Staad.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="#speisekarte">Speisekarte</a></li>
+      <li><a href="#ueber-uns">Über uns</a></li>
+      <li><a href="#besuch">Öffnungszeiten &amp; Kontakt</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+    </ul>
+  </div>
+  <p class="container footer-bottom">© <span data-year>2026</span> Seaside Smashies</p>
+</footer>
+
+<!-- Handy: feste Aktionsleiste unten (Daumenbereich) -->
+<nav class="action-bar" aria-label="Schnellaktionen">
+  <a href="https://www.just-eat.ch/" class="action action--primary" target="_blank" rel="noopener">
+    <svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg><span>Bestellen</span>
+  </a>
+  <a href="tel:+41718555056" class="action">
+    <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Anrufen</span>
+  </a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Hauptstrasse+2,+9422+Staad,+Schweiz" class="action" target="_blank" rel="noopener">
+    <svg class="ico" aria-hidden="true"><use href="#i-nav"/></svg><span>Route</span>
+  </a>
+</nav>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
