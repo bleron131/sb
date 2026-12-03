@@ -29,6 +29,6 @@ Statische Website (HTML/CSS/JS, kein Build-Schritt). Einfach `index.html` im Bro
 **Öffnungszeiten ändern:** in `index.html` in der Tabelle `class="hours"` den Text **und**
 die Werte `data-open` / `data-close` anpassen (daraus rechnet die „Jetzt geöffnet“-Anzeige).
 
-**Just-Eat-Link eintragen:** alle `https://www.just-eat.ch/` in `index.html` durch den genauen Link ersetzen.
+**Just-Eat-Link:** steht mehrfach in `index.html` (`https://www.just-eat.ch/en/menu/seaside-smashies`).
 
 **Platzhalter finden:** nach `class="ph` suchen.

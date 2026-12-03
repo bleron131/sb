@@ -26,7 +26,7 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 **Seaside Smashies** – Smashburger-Laden in Staad (SG, Schweiz) direkt am Bodensee.
 
 - **Angebot:** Smashburger (Single/Double), Chicken, Veggie-Falafel, Homemade Pepito, Snacks, Getränke.
-  Take-away, Lieferung (Just Eat), Sitzplätze im Freien, Hunde willkommen.
+  Take-away, Lieferung (Just Eat: https://www.just-eat.ch/en/menu/seaside-smashies), Sitzplätze im Freien, Hunde willkommen.
 - **Zielgruppe:** Gäste aus der Region und Ausflügler am See; die meisten kommen übers Handy.
 - **Adresse:** Hauptstrasse 2, 9422 Staad, Schweiz · **Telefon:** +41 71 855 50 56
 - **TikTok:** @seasidesmashies · **E-Mail:** fehlt noch
@@ -39,6 +39,6 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
   Käse-Gold `#f2b632`. Schriften Fraunces (Überschriften) + Karla (Text), selbst gehostet in `assets/fonts`.
 - **Logo:** keins vorhanden (Platzhalter im Header). **Bilder:** nur ein Burgerfoto (aus Repo `bleron131/smashburger`).
 - **Quellen:** frühere Repos `bleron131/seaside.smashies` und `bleron131/smashburger` (nur gelesen).
-  Just-Eat-Seite war aus der Cloud-Umgebung nicht abrufbar.
+  Just-Eat-Seite blockt automatische Zugriffe (Bot-Schutz) – Inhalte von dort muss der Kunde liefern.
 - **Technik:** statisches HTML/CSS/JS ohne Build-Schritt. Fehlende Infos sind mit `class="ph"`
   (gelb-gestreift, „⚠ Platzhalter“) markiert – `grep -n 'class="ph' *.html` listet sie alle.
