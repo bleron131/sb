@@ -476,3 +476,42 @@ button { font: inherit; cursor: pointer; }
 }
 .brand { min-height: 48px; }
 .contact-row a.value { display: inline-flex; align-items: center; min-height: 44px; margin-block: -10px -8px; }
+
+/* ---------- Speisekarte mit Fotos ---------- */
+.dish--img { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 14px; align-items: center; }
+.dish-img {
+  width: 76px; height: auto; aspect-ratio: 113 / 85; object-fit: cover;
+  border-radius: 10px; background: #fff; border: 1px solid var(--line);
+}
+.dish-body { min-width: 0; }
+.dishes:has(.dish--img) { gap: 16px; }
+.sauces { margin-top: 18px; padding-top: 14px; border-top: 1px dashed var(--line); font-size: .9375rem; color: var(--muted); }
+.sauces strong { color: var(--text); }
+.menu-order-note { margin-top: 6px; font-family: var(--font-body); font-size: .9688rem !important; font-weight: 500 !important; color: rgba(255, 255, 255, .85); }
+
+/* Über uns: echtes Foto */
+.about-photo { width: 100%; height: auto; aspect-ratio: 940 / 430; object-fit: cover; border-radius: var(--radius); }
+
+/* Lieferzeiten */
+.hours-sub { margin-top: 22px; font-family: var(--font-body); font-size: .8125rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--sea); }
+.hours--delivery th, .hours--delivery td { padding: 8px 0; font-size: .9688rem; }
+.hours--delivery th { white-space: normal; }
+
+@media (min-width: 960px) {
+  .dish--img { grid-template-columns: 84px minmax(0, 1fr); }
+  .dish-img { width: 84px; }
+  .menu-cat--wide { grid-column: span 2; }
+  .drink-groups { grid-template-columns: 1fr 1fr; column-gap: 36px; }
+  .drink-groups > div:nth-child(3) { grid-column: 1 / -1; }
+  .drink-groups > div:nth-child(3) .dishes { display: block; column-count: 2; column-gap: 36px; }
+  .drink-groups > div:nth-child(3) .dish { break-inside: avoid; margin-bottom: 10px; }
+  .h4-spacer { display: block; }
+  .about-inner { grid-template-columns: 6fr 6fr; }
+  .about-photo { aspect-ratio: 4 / 3.4; }
+}
+.ph-tag { white-space: nowrap; }
+@media (min-width: 960px) {
+  .dish--img { grid-template-columns: 68px minmax(0, 1fr); gap: 12px; }
+  .dish-img { width: 68px; }
+  .about-photo { aspect-ratio: 5 / 4; }
+}

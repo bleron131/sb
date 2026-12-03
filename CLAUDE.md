@@ -37,7 +37,11 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 - **Sprache:** Deutsch (Schweiz, „ss“ statt „ß“).
 - **Design:** Farben Schwarz `#060806`, Creme `#f6f1e7`, Rot `#c8243a`, See-Petrol `#1f5c5e`/`#8fd3c7`,
   Käse-Gold `#f2b632`. Schriften Fraunces (Überschriften) + Karla (Text), selbst gehostet in `assets/fonts`.
-- **Logo:** keins vorhanden (Platzhalter im Header). **Bilder:** nur ein Burgerfoto (aus Repo `bleron131/smashburger`).
+- **Logo:** nur winzig auf Just Eat sichtbar, Datei fehlt (Platzhalter im Header).
+- **Bilder:** Hero-Burger aus Repo `bleron131/smashburger`; Speisekarten-Fotos (`assets/img/menu/`) und
+  Über-uns-Foto aus Just-Eat-Screenshots des Kunden ausgeschnitten (klein, besser: Originale vom Kunden).
+- **Preise:** wie bei Just Eat (Stand Dez. 2026; Burger/Pepito 1 CHF teurer als in den alten Repos).
+  Lieferung über Just Eat: ab CHF 25, gratis; Lieferzeiten Di–Do 11–22, Fr/Sa 11–01, So 11–22, Mo keine.
 - **Quellen:** frühere Repos `bleron131/seaside.smashies` und `bleron131/smashburger` (nur gelesen).
   Just-Eat-Seite blockt automatische Zugriffe (Bot-Schutz) – Inhalte von dort muss der Kunde liefern.
 - **Technik:** statisches HTML/CSS/JS ohne Build-Schritt. Fehlende Infos sind mit `class="ph"`
