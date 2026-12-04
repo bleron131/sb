@@ -32,6 +32,8 @@
   });
 
   function toMin(hhmm) { var p = hhmm.split(':'); return (+p[0]) * 60 + (+p[1]); }
+  // Schliesszeit „24:00“ (Mitternacht) wird als „00:00“ angezeigt
+  function label(hhmm) { return hhmm === '24:00' ? '00:00' : hhmm; }
 
   // Aktuelle Zeit in der Schweiz – unabhängig davon, wo der Besucher gerade ist.
   function nowInZurich() {
@@ -48,7 +50,7 @@
     var today = hours[now.day];
     if (today && now.min >= toMin(today.open) && now.min < toMin(today.close)) {
       var left = toMin(today.close) - now.min;
-      return { open: true, text: left <= 30 ? 'Schliesst bald · bis ' + today.close : 'Jetzt geöffnet · bis ' + today.close };
+      return { open: true, text: left <= 30 ? 'Schliesst bald · bis ' + label(today.close) : 'Jetzt geöffnet · bis ' + label(today.close) };
     }
     if (today && now.min < toMin(today.open)) {
       return { open: false, text: 'Geschlossen · öffnet heute ' + today.open };

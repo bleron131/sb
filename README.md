@@ -28,6 +28,7 @@ Statische Website (HTML/CSS/JS, kein Build-Schritt). Einfach `index.html` im Bro
 
 **Öffnungszeiten ändern:** in `index.html` in der Tabelle `class="hours"` den Text **und**
 die Werte `data-open` / `data-close` anpassen (daraus rechnet die „Jetzt geöffnet“-Anzeige).
+Bis Mitternacht offen: `data-close="24:00"` schreiben (angezeigt wird „00:00“).
 
 **Just-Eat-Link:** steht mehrfach in `index.html` (`https://www.just-eat.ch/en/menu/seaside-smashies`).
 

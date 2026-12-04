@@ -30,8 +30,8 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 - **Zielgruppe:** Gäste aus der Region und Ausflügler am See; die meisten kommen übers Handy.
 - **Adresse:** Hauptstrasse 2, 9422 Staad, Schweiz · **Telefon:** +41 71 855 50 56
 - **TikTok:** @seasidesmashies · **E-Mail:** fehlt noch
-- **Öffnungszeiten:** Mo geschlossen · Di–Do 11:30–21:00 · Fr 11:30–22:00 ·
-  Sa ?–22:00 (Quellen widersprechen sich: 11:30 oder 12:00) · So 12:00–21:00
+- **Öffnungszeiten** (vom Kunden geliefert, Dez. 2026): Mo geschlossen · Di–Do 11:00–22:00 ·
+  Fr & Sa 11:00–00:00 · So 11:00–22:00. Im HTML steht Mitternacht als `data-close="24:00"`.
 - **Seiten:** One-Pager mit Start (Hero + „Jetzt bestellen“ → Just Eat), Speisekarte, Über uns,
   Öffnungszeiten/Adresse/Karte/Kontakt; dazu `impressum.html`, `datenschutz.html`.
 - **Sprache:** Deutsch (Schweiz, „ss“ statt „ß“).
