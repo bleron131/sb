@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://DOMAIN-EINTRAGEN.ch/sitemap.xml
+Sitemap: https://bleron131.github.io/sb/sitemap.xml

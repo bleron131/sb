@@ -58,7 +58,9 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
   Inhalt laut Kunde: Karte/TWINT im Laden, Just Eat, TikTok; **keine** Videoüberwachung, kein WhatsApp,
   keine Bewerbungen, keine Statistik. Neue Dienste oder Einbettungen → Text anpassen.
 - **SEO:** Meta-Tags, JSON-LD (FastFoodRestaurant inkl. Öffnungszeiten), `sitemap.xml`, `robots.txt`, `.htaccess`
-  (HTTPS, Kompression, Caching). Domain noch nicht gekauft → Platzhalter `DOMAIN-EINTRAGEN.ch` in
-  `index.html`, `sitemap.xml`, `robots.txt` ersetzen. Schritte für Search Console & Google-Profil im README.
+  (HTTPS, Kompression, Caching). Domain noch nicht gekauft → vorläufig GitHub Pages
+  https://bleron131.github.io/sb/ (Repo öffentlich, Branch `claude/keen-meitner-n5rs8d`); diese URL in `index.html`,
+  `sitemap.xml`, `robots.txt` nach dem Domainkauf ersetzen. `404.html` setzt per Skript die passende `<base>`.
+  Achtung: Das Repo ist öffentlich – alles darin (auch CLAUDE.md, README) ist für alle lesbar, nie Schlüssel ablegen. Schritte für Search Console & Google-Profil im README.
 - **Technik:** statisches HTML/CSS/JS ohne Build-Schritt. Fehlende Infos sind mit `class="ph"`
   (gelb-gestreift, „⚠ Platzhalter“) markiert – `grep -n 'class="ph' *.html` listet sie alle.

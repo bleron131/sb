@@ -56,8 +56,11 @@ Schon eingebaut:
 - Lighthouse-Test (Dez. 2026): Handy 99 / 100 / 100 / 100, Computer 100 / 100 / 100 / 100
   (Leistung / Barrierefreiheit / Best Practices / SEO)
 
-**Nach dem Domainkauf zuerst:** `DOMAIN-EINTRAGEN.ch` überall durch die echte Domain ersetzen
-(`grep -rn DOMAIN-EINTRAGEN .` zeigt alle Stellen: `index.html`, `sitemap.xml`, `robots.txt`).
+**Vorläufig online über GitHub Pages:** https://bleron131.github.io/sb/ (Branch `claude/keen-meitner-n5rs8d`, Ordner `/`).
+Diese Adresse steht auch in `index.html`, `sitemap.xml` und `robots.txt`.
+**Nach dem Domainkauf:** `https://bleron131.github.io/sb/` überall durch die echte Domain ersetzen
+(`grep -rn 'bleron131.github.io/sb' .` zeigt alle Stellen).
+`.nojekyll` sorgt dafür, dass GitHub Pages die Dateien unverändert ausliefert.
 Bei Öffnungszeiten-Änderungen auch die strukturierten Daten (`openingHoursSpecification`) anpassen.
 
 Danach (alles gratis):
