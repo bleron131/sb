@@ -302,9 +302,9 @@ button { font: inherit; cursor: pointer; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--ink); color: rgba(246, 241, 231, .78); padding: 48px 0 24px; }
-.footer-inner { display: grid; gap: 24px; }
+.footer-inner { display: grid; gap: 16px 24px; }
 .footer-logo { display: block; width: 112px; height: 112px; border-radius: 50%; }
-.footer-tag { margin-top: 16px; }
+.footer-tag { margin: 0; }
 .footer-links { display: grid; gap: 2px; }
 .footer-links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 .footer-links a:hover { color: var(--cream); text-decoration: underline; }
@@ -397,7 +397,9 @@ button { font: inherit; cursor: pointer; }
   .map-wrap { grid-column: 1 / -1; min-height: 380px; }
   .map-wrap iframe { min-height: 380px; }
 
-  .footer-inner { grid-template-columns: 1fr auto; align-items: start; }
+  /* Logo oben, darunter Satz links und Links rechts auf gleicher Höhe */
+  .footer-inner { grid-template-columns: 1fr auto; align-items: center; }
+  .footer-logo { grid-column: 1 / -1; }
   .footer-links { grid-auto-flow: column; gap: 22px; }
 }
 
