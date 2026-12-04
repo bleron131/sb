@@ -524,3 +524,16 @@ button { font: inherit; cursor: pointer; }
   .dish { transition: transform .2s var(--ease), box-shadow .2s var(--ease); }
   .dish:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(23, 20, 15, .08); }
 }
+
+/* ---------- Fehlerseite 404 ---------- */
+.error-page { min-height: 100svh; padding-bottom: 0; background: radial-gradient(circle at 50% 30%, rgba(31, 92, 94, .35), transparent 60%), var(--ink); color: var(--cream); }
+.error-main { min-height: 100svh; display: grid; place-content: center; justify-items: center; text-align: center; padding-block: 48px; }
+.error-logo img { display: block; width: 112px; height: 112px; border-radius: 50%; }
+.error-code { margin-top: 20px; font-family: var(--font-display); font-weight: 800; font-size: clamp(5rem, 22vw, 9rem); line-height: 1; letter-spacing: -.04em; color: var(--cheese); }
+.error-title { margin-top: 8px; font-size: clamp(1.75rem, 7vw, 2.75rem); font-weight: 800; letter-spacing: -.015em; max-width: 18ch; }
+.error-text { margin-top: 14px; max-width: 42ch; color: rgba(246, 241, 231, .8); }
+.error-actions { margin-top: 28px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.error-contact { margin-top: 24px; font-size: .9375rem; color: rgba(246, 241, 231, .7); }
+.error-contact a { color: var(--sea-light); font-weight: 700; }
+.section-title, .error-title { text-wrap: balance; }
+.error-contact a[href^="tel:"] { white-space: nowrap; }

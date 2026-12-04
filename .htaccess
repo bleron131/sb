@@ -1,5 +1,8 @@
 # Einstellungen für den Webserver (Apache, z. B. bei Hostpoint)
 
+# 0) Eigene Fehlerseite, wenn eine Adresse nicht existiert
+ErrorDocument 404 /404.html
+
 # 1) Immer verschlüsselt: http:// -> https://
 <IfModule mod_rewrite.c>
   RewriteEngine On

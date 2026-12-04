@@ -23,10 +23,12 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 
 ## Kunde
 
-**Seaside Smashies** – Smashburger-Laden in Staad (SG, Schweiz) direkt am Bodensee.
+**Seaside Smashies** – Smashburger-Laden in Staad (SG, Schweiz), ca. 50–100 m vom Bodensee
+(kein direkter Seeblick vom Laden aus – nicht „direkt am See“ oder „Seeblick“ schreiben).
 
 - **Angebot:** Smashburger (Single/Double), Chicken, Veggie-Falafel, Homemade Pepito, Snacks, Getränke.
-  Take-away, Lieferung (Just Eat: https://www.just-eat.ch/en/menu/seaside-smashies), Sitzplätze im Freien, Hunde willkommen.
+  Take-away, Lieferung (Just Eat: https://www.just-eat.ch/en/menu/seaside-smashies), Sitzplätze drinnen und draussen, Hunde willkommen.
+  Viele (nicht alle) Saucen hausgemacht. Badge „Unser Favorit“ beim Double Smashies vom Kunden bestätigt.
 - **Zielgruppe:** Gäste aus der Region und Ausflügler am See; die meisten kommen übers Handy.
 - **Adresse:** Hauptstrasse 2, 9422 Staad, Schweiz · **Telefon:** +41 71 855 50 56
 - **TikTok:** @seaside_smashies (https://www.tiktok.com/@seaside_smashies, vom Kunden bestätigt) · **E-Mail:** fehlt noch
@@ -40,9 +42,10 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 - **Logo:** vom Kunden geliefert (Dez. 2026, rundes oranges Badge mit Burger und Krone). Freigestellt als
   `assets/img/logo-original.png` (Master, 792 px) und `logo-128/256/512.webp`; Favicon und Apple-Icon daraus.
   Header und Footer zeigen nur das Logo, kein Schriftzug „Seaside Smashies“ mehr.
-- **Bilder:** Hero-Burger aus Repo `bleron131/smashburger`; Speisekarten-Fotos (`assets/img/menu/`) und
+- **Bilder:** Hero-Burger aus Repo `bleron131/smashburger` (laut Kunde KI-generiert, im Impressum als Symbolbild genannt); Speisekarten-Fotos (`assets/img/menu/`) und
   Über-uns-Foto vom Kunden (Dez. 2026, 1600×650, `about-food-800/1600.webp`, ungeschnitten als breites
-  Bild über dem Text). Speisekarten-Fotos klein aus Screenshots – besser: Originale vom Kunden.
+  Bild über dem Text; zeigt auch Crevetten-Burger und Zwiebelringe, die nicht auf der Karte stehen – Herkunft offen).
+  `og-image.jpg` (1200×630) = dieses Foto mit Logo unten links. Speisekarten-Fotos klein aus Screenshots – besser: Originale vom Kunden.
 - **Preise:** wie bei Just Eat (Stand Dez. 2026; Burger/Pepito 1 CHF teurer als in den alten Repos).
   Lieferung über Just Eat: ab CHF 25, gratis; Lieferzeiten Di–Do 11–22, Fr/Sa 11–01, So 11–22, Mo keine.
 - **Quellen:** frühere Repos `bleron131/seaside.smashies` und `bleron131/smashburger` (nur gelesen).
