@@ -41,7 +41,8 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
   `assets/img/logo-original.png` (Master, 792 px) und `logo-128/256/512.webp`; Favicon und Apple-Icon daraus.
   Header und Footer zeigen nur das Logo, kein Schriftzug „Seaside Smashies“ mehr.
 - **Bilder:** Hero-Burger aus Repo `bleron131/smashburger`; Speisekarten-Fotos (`assets/img/menu/`) und
-  Über-uns-Foto aus Just-Eat-Screenshots des Kunden ausgeschnitten (klein, besser: Originale vom Kunden).
+  Über-uns-Foto vom Kunden (Dez. 2026, 1600×650, `about-food-800/1600.webp`, ungeschnitten als breites
+  Bild über dem Text). Speisekarten-Fotos klein aus Screenshots – besser: Originale vom Kunden.
 - **Preise:** wie bei Just Eat (Stand Dez. 2026; Burger/Pepito 1 CHF teurer als in den alten Repos).
   Lieferung über Just Eat: ab CHF 25, gratis; Lieferzeiten Di–Do 11–22, Fr/Sa 11–01, So 11–22, Mo keine.
 - **Quellen:** frühere Repos `bleron131/seaside.smashies` und `bleron131/smashburger` (nur gelesen).

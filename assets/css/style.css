@@ -423,7 +423,7 @@ button { font: inherit; cursor: pointer; }
 .map-consent .map-fallback-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 .map-fallback-link { color: var(--sea); text-decoration: underline; text-underline-offset: 3px; }
 .contact-actions { grid-template-columns: 1fr; }
-.about-media { order: 2; }
+.about-media { order: 0; }
 @media (max-width: 959px) {
   .hero-media { height: min(36svh, 340px); }
   .hero-title { font-size: clamp(2.5rem, 11vw, 4.5rem); }
@@ -446,20 +446,20 @@ button { font: inherit; cursor: pointer; }
 .menu-order-note { margin-top: 6px; font-family: var(--font-body); font-size: .9688rem !important; font-weight: 500 !important; color: rgba(255, 255, 255, .85); }
 
 /* Über uns: echtes Foto */
-.about-photo { width: 100%; height: auto; aspect-ratio: 940 / 430; object-fit: cover; border-radius: var(--radius); }
+.about-photo { display: block; width: 100%; height: auto; aspect-ratio: 1600 / 650; object-fit: cover; border-radius: var(--radius); }
 
 /* Lieferzeiten */
 .hours-sub { margin-top: 22px; font-family: var(--font-body); font-size: .8125rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--sea); }
 .hours--delivery th, .hours--delivery td { padding: 8px 0; font-size: .9688rem; }
 .hours--delivery th { white-space: normal; }
 
-@media (min-width: 960px) {
-  .about-inner { grid-template-columns: 6fr 6fr; }
-  .about-photo { aspect-ratio: 4 / 3.4; }
-}
 .ph-tag { white-space: nowrap; }
+/* Über uns am Computer: breites Foto ganz oben, darunter Text links und Vorteile rechts */
 @media (min-width: 960px) {
-  .about-photo { aspect-ratio: 5 / 4; }
+  .about-inner { grid-template-columns: 1fr; gap: 56px; }
+  .about-copy { display: grid; grid-template-columns: 6fr 5fr; column-gap: 72px; align-items: start; }
+  .about-copy > :not(.features) { grid-column: 1; }
+  .about-copy > .features { grid-column: 2; grid-row: 1 / span 4; margin-top: 0; grid-template-columns: 1fr; }
 }
 
 /* =====================================================================
