@@ -45,3 +45,26 @@ Bis Mitternacht offen: `data-close="24:00"` schreiben (angezeigt wird „00:00�
 - Beim Hoster HTTPS einschalten (bei Hostpoint im Control Panel das kostenlose SSL-Zertifikat aktivieren).
 - Falls die Seite doch nicht bei Hostpoint liegt: Hoster in `datenschutz.html` (Punkte 3, 10, 11) anpassen.
 - Datenschutzerklärung vom Betreiber prüfen lassen und das Datum „Stand“ aktuell halten.
+
+### Bei Google gefunden werden (SEO)
+
+Schon eingebaut:
+- Titel, Beschreibung und Vorschaubild für Google, WhatsApp und Co. (`<head>` in `index.html`)
+- Strukturierte Daten für Google (Restaurant, Adresse, Telefon, Öffnungszeiten, Menü, TikTok, Just Eat)
+- `sitemap.xml` und `robots.txt`, genau eine `<h1>`, Alt-Texte für alle Bilder, Ortsnamen im Text
+- `.htaccess` für Hostpoint: leitet auf HTTPS um, komprimiert Dateien und speichert sie im Browser zwischen
+- Lighthouse-Test (Dez. 2026): Handy 99 / 100 / 100 / 100, Computer 100 / 100 / 100 / 100
+  (Leistung / Barrierefreiheit / Best Practices / SEO)
+
+**Nach dem Domainkauf zuerst:** `DOMAIN-EINTRAGEN.ch` überall durch die echte Domain ersetzen
+(`grep -rn DOMAIN-EINTRAGEN .` zeigt alle Stellen: `index.html`, `sitemap.xml`, `robots.txt`).
+Bei Öffnungszeiten-Änderungen auch die strukturierten Daten (`openingHoursSpecification`) anpassen.
+
+Danach (alles gratis):
+1. **Google Search Console** (search.google.com/search-console): Property „Domain“ anlegen,
+   den TXT-Eintrag bei Hostpoint im DNS hinterlegen, dann unter „Sitemaps“ `sitemap.xml` einreichen.
+2. **Google Unternehmensprofil** (business.google.com): Laden anlegen oder beanspruchen, Website-Link,
+   Öffnungszeiten, Fotos und Speisekarte eintragen. Bringt für „Burger Staad“ am meisten.
+3. **Verzeichnisse:** Eintrag bei local.ch / search.ch prüfen und Website eintragen.
+4. **Links:** Website in die TikTok-Bio und, falls möglich, ins Just-Eat-Profil setzen.
+5. **Test:** pagespeed.web.dev mit der echten Domain laufen lassen.

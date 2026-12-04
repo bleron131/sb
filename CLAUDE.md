@@ -53,5 +53,8 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
   meist max. ½ Jahr (Stand Dez. 2026). Falls anderer Hoster: Punkt 3/10/11 anpassen.
   Inhalt laut Kunde: Karte/TWINT im Laden, Just Eat, TikTok; **keine** Videoüberwachung, kein WhatsApp,
   keine Bewerbungen, keine Statistik. Neue Dienste oder Einbettungen → Text anpassen.
+- **SEO:** Meta-Tags, JSON-LD (FastFoodRestaurant inkl. Öffnungszeiten), `sitemap.xml`, `robots.txt`, `.htaccess`
+  (HTTPS, Kompression, Caching). Domain noch nicht gekauft → Platzhalter `DOMAIN-EINTRAGEN.ch` in
+  `index.html`, `sitemap.xml`, `robots.txt` ersetzen. Schritte für Search Console & Google-Profil im README.
 - **Technik:** statisches HTML/CSS/JS ohne Build-Schritt. Fehlende Infos sind mit `class="ph"`
   (gelb-gestreift, „⚠ Platzhalter“) markiert – `grep -n 'class="ph' *.html` listet sie alle.

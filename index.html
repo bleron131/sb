@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Seaside Smashies – Smashburger in Staad am Bodensee</title>
-  <meta name="description" content="Seaside Smashies in Staad: frisch gesmashte Burger, Chicken, Veggie-Falafel, Pepito und Snacks. Take-away, Lieferung und Sitzplätze im Freien direkt am Bodensee." />
+  <meta name="description" content="Smashburger in Staad am Bodensee, zwischen Rorschach und Altenrhein: frisch gesmashte Burger, Chicken, Veggie-Falafel, Pepito und Snacks. Take-away, Lieferung und Sitzplätze am See." />
+  <link rel="canonical" href="https://DOMAIN-EINTRAGEN.ch/" />
   <meta name="theme-color" content="#060806" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
@@ -12,7 +13,9 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Seaside Smashies – Smashburger in Staad" />
   <meta property="og:description" content="Frisch gesmashte Burger direkt am Bodensee. Take-away &amp; Lieferung." />
-  <meta property="og:image" content="assets/img/og-image.jpg" />
+  <meta property="og:url" content="https://DOMAIN-EINTRAGEN.ch/" />
+  <meta property="og:image" content="https://DOMAIN-EINTRAGEN.ch/assets/img/og-image.jpg" />
+  <meta property="og:site_name" content="Seaside Smashies" />
   <meta property="og:locale" content="de_CH" />
 
   <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin />
@@ -21,23 +24,62 @@
   <link rel="stylesheet" href="assets/css/style.css" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FastFoodRestaurant",
-    "name": "Seaside Smashies",
-    "servesCuisine": ["Burger", "American"],
-    "priceRange": "CHF 10–20",
-    "telephone": "+41718555056",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Hauptstrasse 2",
-      "postalCode": "9422",
-      "addressLocality": "Staad",
-      "addressCountry": "CH"
+{
+  "@context": "https://schema.org",
+  "@type": "FastFoodRestaurant",
+  "name": "Seaside Smashies",
+  "url": "https://DOMAIN-EINTRAGEN.ch/",
+  "logo": "https://DOMAIN-EINTRAGEN.ch/assets/img/logo-512.webp",
+  "image": "https://DOMAIN-EINTRAGEN.ch/assets/img/og-image.jpg",
+  "description": "Smashburger-Laden direkt am Bodensee in Staad: Burger, Chicken, Veggie-Falafel, Pepito und Snacks. Take-away, Lieferung und Sitzplätze im Freien.",
+  "servesCuisine": [
+    "Burger",
+    "Smashburger",
+    "American"
+  ],
+  "priceRange": "CHF 4–17",
+  "telephone": "+41718555056",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Hauptstrasse 2",
+    "postalCode": "9422",
+    "addressLocality": "Staad",
+    "addressRegion": "SG",
+    "addressCountry": "CH"
+  },
+  "hasMenu": "https://DOMAIN-EINTRAGEN.ch/#speisekarte",
+  "acceptsReservations": false,
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Sunday"
+      ],
+      "opens": "11:00",
+      "closes": "22:00"
     },
-    "acceptsReservations": false,
-    "sameAs": ["https://www.tiktok.com/@seaside_smashies"]
-  }
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "11:00",
+      "closes": "23:59"
+    }
+  ],
+  "potentialAction": {
+    "@type": "OrderAction",
+    "target": "https://www.just-eat.ch/en/menu/seaside-smashies"
+  },
+  "sameAs": [
+    "https://www.tiktok.com/@seaside_smashies",
+    "https://www.just-eat.ch/en/menu/seaside-smashies"
+  ]
+}
   </script>
   <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -171,9 +213,9 @@
           <p class="cat-note">Brioche Bun mit einem Smash Rindfleisch-Patty</p>
         </header>
         <ul class="dishes">
-          <li class="dish"><img class="dish-img" src="assets/img/menu/single-classic.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Single Smashies </span>Classic</h4><p class="price">CHF 11.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/single-cheesy.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Single Smashies </span>Cheesy</h4><p class="price">CHF 12.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/single-seaside.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Single Smashies </span>Seaside</h4><p class="price">CHF 13.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/single-classic.webp" width="113" height="85" alt="Single Smashies Classic" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Single Smashies </span>Classic</h4><p class="price">CHF 11.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/single-cheesy.webp" width="113" height="85" alt="Single Smashies Cheesy" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Single Smashies </span>Cheesy</h4><p class="price">CHF 12.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/single-seaside.webp" width="113" height="85" alt="Single Smashies Seaside" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Single Smashies </span>Seaside</h4><p class="price">CHF 13.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></div></li>
         </ul>
       </section>
 
@@ -184,9 +226,9 @@
           <p class="cat-note">Brioche Bun mit 2× Smash Rindfleisch-Patty</p>
         </header>
         <ul class="dishes">
-          <li class="dish"><img class="dish-img" src="assets/img/menu/double-classic.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Double Smashies </span>Classic</h4><p class="price">CHF 13.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/double-cheesy.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Double Smashies </span>Cheesy</h4><p class="price">CHF 14.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/double-seaside.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Double Smashies </span>Seaside</h4><p class="price">CHF 15.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/double-classic.webp" width="113" height="85" alt="Double Smashies Classic" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Double Smashies </span>Classic</h4><p class="price">CHF 13.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/double-cheesy.webp" width="113" height="85" alt="Double Smashies Cheesy" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Double Smashies </span>Cheesy</h4><p class="price">CHF 14.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/double-seaside.webp" width="113" height="85" alt="Double Smashies Seaside" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Double Smashies </span>Seaside</h4><p class="price">CHF 15.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></div></li>
         </ul>
       </section>
 
@@ -196,9 +238,9 @@
           <p class="cat-note">Brioche Bun mit knusprigem Pouletfilet</p>
         </header>
         <ul class="dishes">
-          <li class="dish"><img class="dish-img" src="assets/img/menu/chicken-classic.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Chicken Smashies </span>Classic</h4><p class="price">CHF 13.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/chicken-cheesy.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Chicken Smashies </span>Cheesy</h4><p class="price">CHF 14.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/chicken-seaside.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Chicken Smashies </span>Seaside</h4><p class="price">CHF 15.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/chicken-classic.webp" width="113" height="85" alt="Chicken Smashies Classic" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Chicken Smashies </span>Classic</h4><p class="price">CHF 13.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/chicken-cheesy.webp" width="113" height="85" alt="Chicken Smashies Cheesy" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Chicken Smashies </span>Cheesy</h4><p class="price">CHF 14.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/chicken-seaside.webp" width="113" height="85" alt="Chicken Smashies Seaside" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Chicken Smashies </span>Seaside</h4><p class="price">CHF 15.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></div></li>
         </ul>
       </section>
 
@@ -208,8 +250,8 @@
           <p class="cat-note">Brioche Bun mit Falafel</p>
         </header>
         <ul class="dishes">
-          <li class="dish"><img class="dish-img" src="assets/img/menu/veggie-classic.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Veggie Falafel Smashies </span>Classic</h4><p class="price">CHF 13.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/veggie-cheesy.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Veggie Falafel Smashies </span>Cheesy</h4><p class="price">CHF 14.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/veggie-classic.webp" width="113" height="85" alt="Veggie Falafel Smashies Classic" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Veggie Falafel Smashies </span>Classic</h4><p class="price">CHF 13.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/veggie-cheesy.webp" width="113" height="85" alt="Veggie Falafel Smashies Cheesy" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Veggie Falafel Smashies </span>Cheesy</h4><p class="price">CHF 14.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
         </ul>
       </section>
 
@@ -219,9 +261,9 @@
           <p class="cat-note">Baguettebrot mit Pouletfleischstreifen</p>
         </header>
         <ul class="dishes">
-          <li class="dish"><img class="dish-img" src="assets/img/menu/pepito-classic.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Homemade Pepito </span>Classic</h4><p class="price">CHF 14.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/pepito-cheesy.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Homemade Pepito </span>Cheesy</h4><p class="price">CHF 15.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/pepito-seaside.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Homemade Pepito </span>Seaside</h4><p class="price">CHF 16.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/pepito-classic.webp" width="113" height="85" alt="Homemade Pepito Classic" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Homemade Pepito </span>Classic</h4><p class="price">CHF 14.90</p><p class="dish-desc">Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/pepito-cheesy.webp" width="113" height="85" alt="Homemade Pepito Cheesy" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Homemade Pepito </span>Cheesy</h4><p class="price">CHF 15.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln und Essiggurken</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/pepito-seaside.webp" width="113" height="85" alt="Homemade Pepito Seaside" loading="lazy" /><div class="dish-body"><h4 class="dish-name"><span class="sr-only">Homemade Pepito </span>Seaside</h4><p class="price">CHF 16.90</p><p class="dish-desc">Cheddar, Salat, Tomaten, Zwiebeln, Ei und Essiggurken</p></div></li>
         </ul>
       </section>
 
@@ -230,11 +272,11 @@
           <h3 id="h-snacks">Snacks</h3>
         </header>
         <ul class="dishes">
-          <li class="dish"><img class="dish-img" src="assets/img/menu/fries.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Pommes Frites</h4><p class="price">CHF 5.90</p><p class="dish-desc">Knusprige Kartoffelpommes</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/sweet-potatoes.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Sweet Potatoes</h4><p class="price">CHF 7.90</p><p class="dish-desc">Süsskartoffel-Pommes</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/country-potatoes.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Country Potatoes</h4><p class="price">CHF 7.90</p><p class="dish-desc">Kartoffel-Wedges</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/mozzarella-sticks.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Mozzarella Sticks</h4><p class="price">CHF 8.50</p><p class="dish-desc">6 Stück · Mozzarella in knuspriger Panade</p></div></li>
-          <li class="dish"><img class="dish-img" src="assets/img/menu/nuggets.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Chicken Nuggets</h4><p class="price">CHF 8.90</p><p class="dish-desc">6 Stück · Poulet in knuspriger Panade</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/fries.webp" width="113" height="85" alt="Pommes Frites" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Pommes Frites</h4><p class="price">CHF 5.90</p><p class="dish-desc">Knusprige Kartoffelpommes</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/sweet-potatoes.webp" width="113" height="85" alt="Sweet Potatoes" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Sweet Potatoes</h4><p class="price">CHF 7.90</p><p class="dish-desc">Süsskartoffel-Pommes</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/country-potatoes.webp" width="113" height="85" alt="Country Potatoes" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Country Potatoes</h4><p class="price">CHF 7.90</p><p class="dish-desc">Kartoffel-Wedges</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/mozzarella-sticks.webp" width="113" height="85" alt="Mozzarella Sticks" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Mozzarella Sticks</h4><p class="price">CHF 8.50</p><p class="dish-desc">6 Stück · Mozzarella in knuspriger Panade</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/nuggets.webp" width="113" height="85" alt="Chicken Nuggets" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Chicken Nuggets</h4><p class="price">CHF 8.90</p><p class="dish-desc">6 Stück · Poulet in knuspriger Panade</p></div></li>
         </ul>
         <p class="sauces"><strong>Saucen zur Auswahl:</strong> Cocktail, Knoblauch, Brazil, Algerian, Ketchup, Mayonnaise, Barbecue</p>
       </section>
@@ -244,7 +286,7 @@
           <h3 id="h-dessert">Dessert</h3>
         </header>
         <ul class="dishes">
-          <li class="dish"><img class="dish-img" src="assets/img/menu/baklava.webp" width="113" height="85" alt="" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Baklava</h4><p><span class="ph ph-tag">Preis fehlt</span></p><p class="dish-desc">1 Stück · Frische Baklava aus der Türkei</p></div></li>
+          <li class="dish"><img class="dish-img" src="assets/img/menu/baklava.webp" width="113" height="85" alt="Baklava" loading="lazy" /><div class="dish-body"><h4 class="dish-name">Baklava</h4><p><span class="ph ph-tag">Preis fehlt</span></p><p class="dish-desc">1 Stück · Frische Baklava aus der Türkei</p></div></li>
         </ul>
       </section>
 
@@ -313,7 +355,8 @@
           für maximal krosse Ränder und einen saftigen Kern – jede Bestellung frisch, jede Sauce hausgemacht.
         </p>
         <p>
-          Direkt am Bodensee in Staad verbinden wir amerikanisches Streetfood-Feeling mit Seeblick.
+          Direkt am Bodensee in Staad, zwischen Rorschach und Altenrhein, verbinden wir amerikanisches
+          Streetfood-Feeling mit Seeblick.
           Ob zum Mitnehmen, liefern lassen oder gemütlich draussen sitzen – bei uns ist jeder willkommen,
           sogar dein Hund.
         </p>

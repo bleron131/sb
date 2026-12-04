@@ -1,0 +1,5 @@
+# Suchmaschinen dürfen alles lesen
+User-agent: *
+Allow: /
+
+Sitemap: https://DOMAIN-EINTRAGEN.ch/sitemap.xml
