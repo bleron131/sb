@@ -159,6 +159,22 @@
     update();
   }
 
+  /* ---------- Google-Karte erst nach Klick laden (Datenschutz) ---------- */
+  var mapWrap = document.querySelector('[data-map-src]');
+  var mapBtn = mapWrap && mapWrap.querySelector('[data-map-load]');
+  if (mapBtn) {
+    mapBtn.hidden = false;
+    mapBtn.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.title = 'Karte: Seaside Smashies, Hauptstrasse 2, 9422 Staad';
+      f.src = mapWrap.getAttribute('data-map-src');
+      f.referrerPolicy = 'no-referrer-when-downgrade';
+      f.allowFullscreen = true;
+      mapWrap.replaceChildren(f);
+      f.focus();
+    });
+  }
+
   /* ---------- Sanftes Einblenden ---------- */
   var revealEls = document.querySelectorAll('.menu-cat, .section-head, .about-copy, .about-media, .card, .map-wrap, .menu-order');
   if ('IntersectionObserver' in window) {

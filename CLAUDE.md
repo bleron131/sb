@@ -46,5 +46,8 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
   Lieferung über Just Eat: ab CHF 25, gratis; Lieferzeiten Di–Do 11–22, Fr/Sa 11–01, So 11–22, Mo keine.
 - **Quellen:** frühere Repos `bleron131/seaside.smashies` und `bleron131/smashburger` (nur gelesen).
   Just-Eat-Seite blockt automatische Zugriffe (Bot-Schutz) – Inhalte von dort muss der Kunde liefern.
+- **Datenschutz:** keine Cookies, kein Tracking, nichts im Browser gespeichert → kein Cookie-Banner.
+  Google-Karte nur per Zwei-Klick (`data-map-src` + `data-map-load`). `datenschutz.html` ist ein Entwurf
+  nach DSG/DSGVO mit Platzhaltern (Inhaber:in, E-Mail, Hoster, Log-Dauer). Neue Einbettungen → Text anpassen.
 - **Technik:** statisches HTML/CSS/JS ohne Build-Schritt. Fehlende Infos sind mit `class="ph"`
   (gelb-gestreift, „⚠ Platzhalter“) markiert – `grep -n 'class="ph' *.html` listet sie alle.

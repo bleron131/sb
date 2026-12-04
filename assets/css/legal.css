@@ -11,3 +11,9 @@
 .legal p { margin-top: 8px; }
 .legal a { color: var(--sea); font-weight: 700; }
 .legal-list { list-style: disc; padding-left: 1.25rem; display: grid; gap: 8px; margin-top: 8px; }
+.legal h2[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
+.legal-summary {
+  margin-top: 24px; padding: 20px 22px; border-radius: var(--radius);
+  background: var(--paper); border: 1px solid var(--line);
+}
+.legal-summary h2 { margin-top: 0; }

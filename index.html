@@ -433,18 +433,18 @@
         </article>
 
         <!-- Karte -->
-        <div class="map-wrap">
-          <a class="map-fallback" href="https://www.google.com/maps/search/?api=1&amp;query=Hauptstrasse+2,+9422+Staad,+Schweiz" target="_blank" rel="noopener">
+        <div class="map-wrap" data-map-src="https://www.google.com/maps?q=Hauptstrasse+2,+9422+Staad,+Schweiz&amp;output=embed">
+          <!-- Die Google-Karte lädt erst nach Klick (vorher keine Daten an Google, keine Cookies) -->
+          <div class="map-consent">
             <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>
-            <span>Hauptstrasse 2, 9422 Staad</span>
-            <span class="map-fallback-link">In Google Maps öffnen</span>
-          </a>
-          <iframe
-            title="Karte: Seaside Smashies, Hauptstrasse 2, 9422 Staad"
-            src="https://www.google.com/maps?q=Hauptstrasse+2,+9422+Staad,+Schweiz&amp;output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            allowfullscreen></iframe>
+            <p class="map-consent-addr">Hauptstrasse 2, 9422 Staad</p>
+            <button type="button" class="btn btn-red btn-sm" data-map-load hidden>Karte anzeigen</button>
+            <p class="map-consent-note">
+              Die Karte stammt von Google. Erst wenn du sie anzeigst, werden Daten wie deine IP-Adresse an Google übermittelt.
+              <a href="datenschutz.html#google-maps">Mehr dazu</a>
+            </p>
+            <a class="map-fallback-link" href="https://www.google.com/maps/search/?api=1&amp;query=Hauptstrasse+2,+9422+Staad,+Schweiz" target="_blank" rel="noopener">In Google Maps öffnen</a>
+          </div>
         </div>
       </div>
     </div>

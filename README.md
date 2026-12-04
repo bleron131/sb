@@ -33,3 +33,14 @@ Bis Mitternacht offen: `data-close="24:00"` schreiben (angezeigt wird „00:00�
 **Just-Eat-Link:** steht mehrfach in `index.html` (`https://www.just-eat.ch/en/menu/seaside-smashies`).
 
 **Platzhalter finden:** nach `class="ph` suchen.
+
+### Datenschutz & Rechtliches – vor dem Livegang
+
+- Die Website setzt **keine Cookies** und speichert nichts im Browser → **kein Cookie-Banner nötig**.
+  Das gilt nur, solange keine Analyse-Tools, Facebook-/Instagram-Einbettungen, YouTube-Videos o. Ä.
+  dazukommen. Wer so etwas einbaut, muss Datenschutzerklärung und ggf. Einwilligung anpassen.
+- Die **Google-Karte** lädt erst nach Klick auf „Karte anzeigen“ (Zwei-Klick-Lösung in `main.js`).
+- Gelbe Platzhalter in `impressum.html` und `datenschutz.html` ausfüllen: Inhaber:in, E-Mail, UID,
+  Webhoster und dessen Log-Speicherdauer, Bildnachweis.
+- Beim Hoster HTTPS einschalten (bei Netlify, Cloudflare Pages, GitHub Pages automatisch).
+- Datenschutzerklärung vom Betreiber prüfen lassen und das Datum „Stand“ aktuell halten.
