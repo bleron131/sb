@@ -46,6 +46,8 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
   Über-uns-Foto vom Kunden (Dez. 2026, 1600×650, `about-food-800/1600.webp`, ungeschnitten als breites
   Bild über dem Text; zeigt auch Crevetten-Burger und Zwiebelringe, die nicht auf der Karte stehen – Herkunft offen).
   `og-image.jpg` (1200×630) = dieses Foto mit Logo unten links. Speisekarten-Fotos klein aus Screenshots – besser: Originale vom Kunden.
+- **Herkunft/Allergene:** Kasten `.menu-info` unter der Speisekarte; Länder für Rind und Poulet fehlen noch
+  (Platzhalter „Land fehlt“). Allergene: Hinweis „Unser Team gibt dir gerne Auskunft“.
 - **Preise:** wie bei Just Eat (Stand Dez. 2026; Burger/Pepito 1 CHF teurer als in den alten Repos).
   Lieferung über Just Eat: ab CHF 25, gratis; Lieferzeiten Di–Do 11–22, Fr/Sa 11–01, So 11–22, Mo keine.
 - **Quellen:** frühere Repos `bleron131/seaside.smashies` und `bleron131/smashburger` (nur gelesen).

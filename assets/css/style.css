@@ -537,3 +537,14 @@ button { font: inherit; cursor: pointer; }
 .error-contact a { color: var(--sea-light); font-weight: 700; }
 .section-title, .error-title { text-wrap: balance; }
 .error-contact a[href^="tel:"] { white-space: nowrap; }
+
+/* Speisekarte: Herkunft & Allergene */
+.menu-info { margin-top: 40px; display: grid; gap: 10px; padding: 16px 18px; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); font-size: .9688rem; }
+.menu-info > div { display: grid; gap: 2px; }
+.menu-info dt { font-weight: 800; font-size: .8125rem; letter-spacing: .1em; text-transform: uppercase; color: var(--sea); }
+.menu-info dd { margin: 0; color: var(--text); }
+@media (min-width: 640px) {
+  .menu-info { grid-template-columns: auto 1fr; column-gap: 40px; padding: 18px 24px; }
+}
+.menu-info .origin { display: block; }
+.menu-info .origin + .origin { margin-top: 4px; }
