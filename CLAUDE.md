@@ -37,7 +37,9 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
 - **Sprache:** Deutsch (Schweiz, „ss“ statt „ß“).
 - **Design:** Farben Schwarz `#060806`, Creme `#f6f1e7`, Rot `#c8243a`, See-Petrol `#1f5c5e`/`#8fd3c7`,
   Käse-Gold `#f2b632`. Schriften Fraunces (Überschriften) + Karla (Text), selbst gehostet in `assets/fonts`.
-- **Logo:** nur winzig auf Just Eat sichtbar, Datei fehlt (Platzhalter im Header).
+- **Logo:** vom Kunden geliefert (Dez. 2026, rundes oranges Badge mit Burger und Krone). Freigestellt als
+  `assets/img/logo-original.png` (Master, 792 px) und `logo-128/256/512.webp`; Favicon und Apple-Icon daraus.
+  Header und Footer zeigen nur das Logo, kein Schriftzug „Seaside Smashies“ mehr.
 - **Bilder:** Hero-Burger aus Repo `bleron131/smashburger`; Speisekarten-Fotos (`assets/img/menu/`) und
   Über-uns-Foto aus Just-Eat-Screenshots des Kunden ausgeschnitten (klein, besser: Originale vom Kunden).
 - **Preise:** wie bei Just Eat (Stand Dez. 2026; Burger/Pepito 1 CHF teurer als in den alten Repos).
