@@ -176,14 +176,14 @@ button { font: inherit; cursor: pointer; }
 .hero-copy { position: relative; max-width: 36rem; }
 
 .status-pill {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 6px 12px; border-radius: 999px; margin-bottom: 16px;
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 3px 10px; border-radius: 999px; margin-bottom: 12px;
   background: rgba(143, 211, 199, .12); color: var(--sea-light);
-  font-weight: 700; font-size: .9375rem;
+  font-weight: 700; font-size: .8125rem; line-height: 1.5;
 }
-.status-pill .dot { width: 9px; height: 9px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 4px rgba(143, 211, 199, .2); }
+.status-pill .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 3px rgba(143, 211, 199, .2); }
 .status-pill.is-closed { background: rgba(242, 182, 50, .12); color: var(--cheese); }
-.status-pill.is-closed .dot { box-shadow: 0 0 0 4px rgba(242, 182, 50, .2); }
+.status-pill.is-closed .dot { box-shadow: 0 0 0 3px rgba(242, 182, 50, .2); }
 .status-pill--light { background: #e2f2ee; color: #145049; }
 .status-pill--light.is-closed { background: #fbefd2; color: #6b4a00; }
 
