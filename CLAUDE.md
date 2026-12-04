@@ -48,7 +48,8 @@ Trag die Antworten dann unten unter „Kunde“ ein, damit spätere Chats sie ke
   Just-Eat-Seite blockt automatische Zugriffe (Bot-Schutz) – Inhalte von dort muss der Kunde liefern.
 - **Datenschutz:** keine Cookies, kein Tracking, nichts im Browser gespeichert → kein Cookie-Banner.
   Google-Karte nur per Zwei-Klick (`data-map-src` + `data-map-load`). `datenschutz.html` ist ein Entwurf
-  nach DSG/DSGVO mit Platzhaltern (Inhaber:in, E-Mail, Hoster + Land, Log-Dauer, Kartenterminal-Anbieter).
+  nach DSG/DSGVO mit Platzhaltern (Inhaber:in, E-Mail, Log-Dauer, Kartenterminal-Anbieter).
+  Hosting: sehr wahrscheinlich **Hostpoint** (Schweiz), so eingetragen – falls anderer Hoster, Punkt 3/10/11 anpassen.
   Inhalt laut Kunde: Karte/TWINT im Laden, Just Eat, TikTok; **keine** Videoüberwachung, kein WhatsApp,
   keine Bewerbungen, keine Statistik. Neue Dienste oder Einbettungen → Text anpassen.
 - **Technik:** statisches HTML/CSS/JS ohne Build-Schritt. Fehlende Infos sind mit `class="ph"`

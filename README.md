@@ -41,6 +41,7 @@ Bis Mitternacht offen: `data-close="24:00"` schreiben (angezeigt wird „00:00�
   dazukommen. Wer so etwas einbaut, muss Datenschutzerklärung und ggf. Einwilligung anpassen.
 - Die **Google-Karte** lädt erst nach Klick auf „Karte anzeigen“ (Zwei-Klick-Lösung in `main.js`).
 - Gelbe Platzhalter in `impressum.html` und `datenschutz.html` ausfüllen: Inhaber:in, E-Mail, UID,
-  Webhoster und dessen Log-Speicherdauer, Bildnachweis.
-- Beim Hoster HTTPS einschalten (bei Netlify, Cloudflare Pages, GitHub Pages automatisch).
+  Log-Speicherdauer bei Hostpoint, Kartenterminal-Anbieter, Bildnachweis.
+- Beim Hoster HTTPS einschalten (bei Hostpoint im Control Panel das kostenlose SSL-Zertifikat aktivieren).
+- Falls die Seite doch nicht bei Hostpoint liegt: Hoster in `datenschutz.html` (Punkte 3, 10, 11) anpassen.
 - Datenschutzerklärung vom Betreiber prüfen lassen und das Datum „Stand“ aktuell halten.
